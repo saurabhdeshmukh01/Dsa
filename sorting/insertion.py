@@ -7,3 +7,7 @@ def insertion(arr):
             arr[j+1] = arr[j]
             j -= 1
         arr[j+1] = key
+    return arr
+
+arr = [32,54,132,63,135,11,2,6,22]
+print(insertion(arr))
